@@ -6,10 +6,10 @@ Upstream source code for every game, with the source archives published in relea
 
 | Asset | Upstream | Commit | Game | License |
 |---|---|---|---|---|
-| `Parlor-source-a4f3a6f.zip` | https://github.com/blaineam/Parlor | `a4f3a6f6481b842a78d8d1fe1deaa110d9bb0ef1` | Dimmer | AGPL-3.0-or-later |
-| `PSPixelDungeon-source-47c20b4.zip` | https://github.com/Vladiksson/PSPixelDungeon | `47c20b47288e7d0a8e4f4ea304f9c09d87e10917` | PSPixelDungeon | GPL-3.0 |
-| `voxide-source-e9a5ddd.zip` | https://github.com/EBonura/voxide | `e9a5ddd71b39b7373aabed233f59a631d19d39ab` | VoXide | GPL-2.0-or-later |
-| `NIM-source-23f4593.zip` | https://github.com/Theldus/NIM | `23f4593d7b225764f8790c2793d5af38f7c76961` | NIM | GPL-3.0 |
+| `Parlor.zip` | https://github.com/blaineam/Parlor | `a4f3a6f6481b842a78d8d1fe1deaa110d9bb0ef1` | Dimmer | AGPL-3.0-or-later |
+| `PSPixelDungeon.zip` | https://github.com/Vladiksson/PSPixelDungeon | `47c20b47288e7d0a8e4f4ea304f9c09d87e10917` | PSPixelDungeon | GPL-3.0 |
+| `voxide.zip` | https://github.com/EBonura/voxide | `e9a5ddd71b39b7373aabed233f59a631d19d39ab` | VoXide | GPL-2.0-or-later |
+| `NIM.zip` | https://github.com/Theldus/NIM | `23f4593d7b225764f8790c2793d5af38f7c76961` | NIM | GPL-3.0 |
 
 The archives are ZIP files created by GitHub from the upstream repositories at the commit shown.
 

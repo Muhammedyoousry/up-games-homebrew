@@ -31,11 +31,11 @@ textures: CC0 texture set. See the author's credits file in the source archive f
 
 | Game | License | Source |
 |---|---|---|
-| Dimmer (PSP) | AGPL-3.0-or-later | https://github.com/blaineam/Parlor - source archive `Parlor-source-a4f3a6f.zip` in release `source-v1` |
-| PSPixelDungeon (PSP) | GPL-3.0 | https://github.com/Vladiksson/PSPixelDungeon - source archive `PSPixelDungeon-source-47c20b4.zip` in release `source-v1` |
-| Tidebeat (PS1) | AGPL-3.0-or-later | https://github.com/blaineam/Parlor/tree/main/Showcase/roms/psx - source archive `Parlor-source-a4f3a6f.zip` in release `source-v1` |
-| VoXide (PS1) | GPL-2.0-or-later | https://github.com/EBonura/voxide - source archive `voxide-source-e9a5ddd.zip` in release `source-v1` |
-| NIM (PS2) | GPL-3.0 | https://github.com/Theldus/NIM - source archive `NIM-source-23f4593.zip` in release `source-v1` |
+| Dimmer (PSP) | AGPL-3.0-or-later | https://github.com/blaineam/Parlor - source archive `Parlor.zip` in release `source-v1` |
+| PSPixelDungeon (PSP) | GPL-3.0 | https://github.com/Vladiksson/PSPixelDungeon - source archive `PSPixelDungeon.zip` in release `source-v1` |
+| Tidebeat (PS1) | AGPL-3.0-or-later | https://github.com/blaineam/Parlor/tree/main/Showcase/roms/psx - source archive `Parlor.zip` in release `source-v1` |
+| VoXide (PS1) | GPL-2.0-or-later | https://github.com/EBonura/voxide - source archive `voxide.zip` in release `source-v1` |
+| NIM (PS2) | GPL-3.0 | https://github.com/Theldus/NIM - source archive `NIM.zip` in release `source-v1` |
 
 The corresponding source code of these games is available from the authors at the links above and,
 as a copy, in the `source-v1` release of this repository. Each program is distributed WITHOUT ANY
@@ -61,7 +61,7 @@ WARRANTY; see the license texts in `LICENSES/texts/`.
 - Author: The Parlor project (Parlor contributors)
 - Source: https://github.com/blaineam/Parlor
 - License files: `LICENSES/games/dimmer/` (dimmer.LICENSE.txt, parlor.LICENSE)
-- Note: Source code is published in the source-v1 release asset Parlor-source-a4f3a6f.zip (full Parlor repository archive, which contains the Dimmer game and its build files).
+- Note: Source code is published in the source-v1 release asset Parlor.zip (full Parlor repository archive, which contains the Dimmer game and its build files).
 
 ### Mazethingie (PSP) - MIT
 
@@ -81,14 +81,14 @@ WARRANTY; see the license texts in `LICENSES/texts/`.
 - Author: Vladiksson
 - Source: https://github.com/Vladiksson/PSPixelDungeon
 - License files: `LICENSES/games/pspixeldungeon/` (pspixeldungeon.LICENSE)
-- Note: Source code is published in the source-v1 release asset PSPixelDungeon-source-47c20b4.zip.
+- Note: Source code is published in the source-v1 release asset PSPixelDungeon.zip.
 
 ### Tidebeat (PS1) - AGPL-3.0-or-later
 
 - Author: The Parlor project (Parlor contributors)
 - Source: https://github.com/blaineam/Parlor/tree/main/Showcase/roms/psx
 - License files: `LICENSES/games/tidebeat/` (tidebeat.LICENSE.txt, parlor.LICENSE)
-- Note: The ISO image is packed in a ZIP. Source code is published in the source-v1 release asset Parlor-source-a4f3a6f.zip.
+- Note: The ISO image is packed in a ZIP. Source code is published in the source-v1 release asset Parlor.zip.
 
 ### The Stacks (PS1) - MIT
 
@@ -109,7 +109,7 @@ WARRANTY; see the license texts in `LICENSES/texts/`.
 - Author: Emanuele Bonura / Bonnie Studios (EBonura)
 - Source: https://github.com/EBonura/voxide
 - License files: `LICENSES/games/voxide/` (voxide.LICENSE)
-- Note: Includes music under CC BY 4.0 (Mulula VGM Loops) - see NOTICES.md for the attribution; block texture pack and sound effects are CC0. Source code is published in the source-v1 release asset voxide-source-e9a5ddd.zip.
+- Note: Includes music under CC BY 4.0 (Mulula VGM Loops) - see NOTICES.md for the attribution; block texture pack and sound effects are CC0. Source code is published in the source-v1 release asset voxide.zip.
 
 ### Speedy Duck 3D (PS2) - MIT
 
@@ -123,7 +123,7 @@ WARRANTY; see the license texts in `LICENSES/texts/`.
 - Author: Theldus
 - Source: https://github.com/Theldus/NIM
 - License files: `LICENSES/games/nim/` (nim.LICENSE)
-- Note: PACKAGE REBUILT: the author's file is an ELF; it was packed into an ISO9660 image (SYSTEM.CNF + NIM.ELF) outside the app, with the ELF bytes unchanged. Boot status: NOT_TESTED. Source code is published in the source-v1 release asset NIM-source-23f4593.zip.
+- Note: PACKAGE REBUILT: the author's file is an ELF; it was packed into an ISO9660 image (SYSTEM.CNF + NIM.ELF) outside the app, with the ELF bytes unchanged. Boot status: NOT_TESTED. Source code is published in the source-v1 release asset NIM.zip.
 
 ### Mazethingie (PS2) - MIT
 
